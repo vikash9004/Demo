@@ -11,190 +11,34 @@
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: 'Inter', sans-serif;
     }
 
     body {
-      background-color: #f3f4f6;
-      color: #1f2937;
-    }
-
-    header, section, footer {
-      padding: 2rem 1rem;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    header {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-    }
-
-    .name {
-      font-size: 2.5rem;
-      margin-bottom: 1rem;
-      border: 2px solid #3b82f6;
-      padding: 0.5rem 1rem;
-      border-radius: 8px;
-    }
-
-    .namehlt {
-      color: #1d4ed8;
-      background-color: #bfdbfe;
-      font-weight: bold;
-      padding: 0 4px;
-      border-radius: 4px;
-    }
-
-    .des {
-      font-size: 2rem;
-      font-weight: 800;
-      margin-bottom: 0.5rem;
-      color: #0f172a;
-      letter-spacing: 2px;
-    }
-
-    .comp {
-      font-size: 1.2rem;
-      font-weight: 500;
-      color: #475569;
-    }
-
-    .comp:hover {
-      color: #10b981;
-    }
-
-    .hbline {
-      height: 1px;
-      background: #93c5fd;
-      margin: 2rem 0;
-      width: 100%;
-    }
-
-    section {
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-    }
-
-    .pass-container {
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-    }
-
-    .pass {
-      background-color: #e0f2fe;
-      padding: 1.5rem;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-    }
-
-    .phead {
-      font-size: 1.25rem;
-      font-weight: 700;
-      margin-bottom: 0.5rem;
-      color: #2563eb;
-    }
-
-    p {
-      font-size: 1rem;
-      line-height: 1.6;
-      color: #334155;
-    }
-
-    .ll {
-      margin-top: 1.5rem;
-      padding: 0.75rem 2rem;
-      background-color: #2563eb;
+      background-color: #000;
       color: #fff;
-      border: none;
-      border-radius: 6px;
-      cursor: pointer;
-      font-size: 1rem;
-      transition: background 0.3s;
-    }
-
-    .ll:hover {
-      background-color: #1e40af;
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 2rem;
-      padding-top: 2rem;
-    }
-
-    .footerheading {
-      font-size: 1.25rem;
-      font-weight: 700;
-      margin-bottom: 1.5rem;
-    }
-
-    ul {
-      list-style: none;
+      height: 100vh;
       display: flex;
-      flex-wrap: wrap;
       justify-content: center;
-      gap: 1.5rem;
-    }
-
-    li {
-      display: flex;
       align-items: center;
-      gap: 0.5rem;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     }
 
-    .url:hover {
-      color: #1d4ed8;
+    .message {
+      font-size: 1.8rem;
+      opacity: 0;
+      animation: fadeInOut 2s ease-in-out infinite;
+      color: #ccc;
+      letter-spacing: 1px;
+    }
+
+    @keyframes fadeInOut {
+      0%, 100% { opacity: 0.1; }
+      50% { opacity: 1; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="name">Hello, I'm <span class="namehlt">VIKASH MJ</span></div>
-    <div class="des">PRODUCT DESIGNER</div>
-    <div class="comp">ZOHO DESK</div>
-  </header>
-
-  <div class="hbline"></div>
-
-  <section class="pass-container">
-    <div class="pass">
-      <p class="phead">MY PASSION</p>
-      <p>I love transforming ideas into real-world impact. Innovation, creativity, and a future-first mindset are at the heart of every design I create.</p>
-    </div>
-    <div class="pass">
-      <p class="phead">WHAT I TRUST</p>
-      <p>Great outcomes are rooted in meaningful ideas, strong design thinking, and flawless execution. These are the principles I trust to drive success.</p>
-    </div>
-    <a href="Vikash_Resume.pdf" target="_blank">
-      <input class="ll" type="button" value="My Resume">
-    </a>
-  </section>
-
-  <footer>
-    <div class="footerheading">CONTACT US</div>
-    <ul>
-      <li>
-        <img src="li.png" width="30" alt="LinkedIn">
-        <a href="https://www.linkedin.com/in/vikashmj9004/" target="_blank"><span class="url">vikashmj9004/</span></a>
-      </li>
-      <li>
-        <img src="dr.png" width="30" alt="Dribbble">
-        <a href="https://dribbble.com/vikashmj9004" target="_blank"><span class="url">vikashmj9004/</span></a>
-      </li>
-      <li>
-        <img src="tw.png" width="30" alt="Twitter">
-        <a href="https://twitter.com/vikashmj9004" target="_blank"><span class="url">vikashmj9004/</span></a>
-      </li>
-      <li>
-        <img src="in.png" width="30" alt="Instagram">
-        <a href="https://www.instagram.com/vikash_mj_/" target="_blank"><span class="url">vikash_mj_/</span></a>
-      </li>
-    </ul>
-  </footer>
+  <div class="message">Work in progress — because details matter.</div>
 </body>
 </html>
+
